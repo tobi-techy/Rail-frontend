@@ -14,7 +14,7 @@
     }
   },
   "scripts": {
-    "start": "expo start --dev-client",
+    "start": "node init && expo start --dev-client",
     "ios": "node ./node_modules/.bin/expo run:ios",
     "android": "node ./node_modules/.bin/expo run:android",
     "android:seeker": "scripts/build-seeker-release-apk.sh",
