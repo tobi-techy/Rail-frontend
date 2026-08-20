@@ -14,9 +14,6 @@ web-build/
 expo-env.d.ts
 
 # Environment variables (CRITICAL: Never commit these)
-.env
-.env.local
-.env.production
 .env.*.local
 
 # iOS
@@ -95,7 +92,6 @@ docker-compose.yml
 .dockerignore
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -108,3 +104,4 @@ docker-compose.yml
 secrets/
 credentials/
 CLAUDE.local.md
+config.bat
